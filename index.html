@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Melissa</title>
+    <style>
+        /* Estilos CSS opcionais para centralizar e melhorar a aparência */
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #f0f0f0;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+        #mensagem {
+            margin-top: 20px;
+            font-size: 24px;
+            color: #d9534f; /* Cor vermelha */
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Melissa clique aqui:</h1>
+    
+    <button onclick="mostrarMensagem()">
+        Clique
+    </button>
+    
+    <p id="mensagem"></p>
+
+    <script>
+        // Função JavaScript que é executada ao clicar no botão
+        function mostrarMensagem() {
+            // Pega o elemento com o ID "mensagem"
+            const elementoMensagem = document.getElementById('mensagem');
+            
+            // Altera o conteúdo do elemento
+            elementoMensagem.textContent = 'Eu te amo.';
+        }
+    </script>
+
+</body>
+</html>
